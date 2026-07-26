@@ -10,7 +10,7 @@ const capabilities = [
 
 const company = [
   { label: "About Us", href: "/about" },
-  { label: "Insights", href: "/insights" },
+  { label: "Industries", href: "/industries" },
   { label: "Contact Us", href: "/contact" },
   { label: "Privacy Policy", href: "#" },
   { label: "Terms of Use", href: "#" },

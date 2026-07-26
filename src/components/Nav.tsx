@@ -10,8 +10,6 @@ const navLinks = [
   { label: "About Us", href: "/about" },
   { label: "What We Do", href: "/services", hasDropdown: true },
   { label: "Industries", href: "/industries" },
-  { label: "Why TnZ", href: "/why-tnz" },
-  { label: "Insights", href: "/insights" },
 ];
 
 const serviceDropdown = [
